@@ -4,10 +4,10 @@
 <!--FULL and BOOSTED Mags for CHERNARUS-->
 
  <type name="Mag_1911_7Rnd">
-        <nominal>56</nominal>
+        <nominal>45</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>48</min>
+        <min>40</min>
         <quantmin>99</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -31,10 +31,10 @@
         <usage name="Military"/>
     </type>
     <type name="Mag_AK74_30Rnd">
-        <nominal>50</nominal>
+        <nominal>40</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
-        <min>40</min>
+        <min>30</min>
          <quantmin>99</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -157,10 +157,10 @@
         <usage name="ContaminatedArea"/>
     </type>
     <type name="Mag_CZ527_5rnd">
-        <nominal>40</nominal>
+        <nominal>30</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>30</min>
+        <min>20</min>
          <quantmin>99</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -188,7 +188,7 @@
         <value name="Tier4"/>
     </type>
     <type name="Mag_CZ61_20Rnd">
-        <nominal>40</nominal>
+        <nominal>30</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
         <min>20</min>
@@ -203,10 +203,10 @@
         <value name="Tier4"/>
     </type>
     <type name="Mag_CZ75_15Rnd">
-        <nominal>120</nominal>
+        <nominal>80</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
-        <min>80</min>
+        <min>60</min>
         <quantmin>99</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -219,10 +219,10 @@
         <value name="Tier3"/>
     </type>
     <type name="Mag_Deagle_9rnd">
-        <nominal>60</nominal>
+        <nominal>40</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
-        <min>40</min>
+        <min>30</min>
        <quantmin>99</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -255,10 +255,10 @@
         <usage name="Military"/>
     </type>
     <type name="Mag_FNX45_15Rnd">
-        <nominal>60</nominal>
+        <nominal>40</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
-        <min>52</min>
+        <min>30</min>
          <quantmin>99</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -282,10 +282,10 @@
         <usage name="Police"/>
     </type>
     <type name="Mag_IJ70_8Rnd">
-        <nominal>140</nominal>
+        <nominal>80</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
-        <min>100</min>
+        <min>70</min>
          <quantmin>99</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -323,7 +323,7 @@
         <value name="Tier4"/>
     </type>
     <type name="Mag_MKII_10Rnd">
-        <nominal>60</nominal>
+        <nominal>50</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
         <min>40</min>
@@ -367,10 +367,10 @@
 							 
     </type>
     <type name="Mag_P1_8Rnd">
-        <nominal>70</nominal>
+        <nominal>50</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>50</min>
+        <min>40</min>
           <quantmin>99</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -424,7 +424,7 @@
         <value name="Tier3"/>
     </type>
     <type name="Mag_Ruger1022_15Rnd">
-        <nominal>70</nominal>
+        <nominal>50</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
         <min>40</min>
@@ -439,10 +439,10 @@
         <value name="Tier2"/>
     </type>
     <type name="Mag_Ruger1022_30Rnd">
-        <nominal>60</nominal>
+        <nominal>40</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
-        <min>40</min>
+        <min>30</min>
        <quantmin>99</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -520,10 +520,10 @@
         <usage name="ContaminatedArea"/>
     </type>
     <type name="Mag_Saiga_5Rnd">
-        <nominal>36</nominal>
+        <nominal>30</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>32</min>
+        <min>25</min>
         <quantmin>99</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
